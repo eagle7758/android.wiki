@@ -1,4 +1,4 @@
- //以下  兼容Android 5.0以下机型的方法
+# ##  //以下  兼容Android 5.0以下机型的方法
     //1.defaultConfig -->  multiDexEnabledtrue 设为true
     //2.dependencies --> 导入第三方依赖库 compile 'com.android.support:multidex:1.0.0'
     //3.使用自定义的Application继承MultiDexApplication这个类
